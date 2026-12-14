@@ -7,19 +7,23 @@
 <!-- hood behind head -->
 <path d="M101 207q8-144 111-161 109 16 113 161-25 79-112 93-87-14-112-93z" fill="#62432f" stroke="#33241d" stroke-width="12"/><path d="M124 210q2-113 88-135 82 21 89 135" fill="#79583d" stroke="#3a291f" stroke-width="8"/>
 <!-- head ears -->
-<ellipse cx="105" cy="230" rx="22" ry="32" fill="url(#skin)" stroke="#704d39" stroke-width="5"/><ellipse cx="316" cy="230" rx="22" ry="32" fill="url(#skin)" stroke="#704d39" stroke-width="5"/>
-<path d="M111 185q0-93 99-109 99 15 99 109l-10 98q-16 83-89 93-77-11-90-94z" fill="url(#skin)" stroke="#704d39" stroke-width="6"/>
-<!-- tonsure bald crown -->
-<path d="M136 154q7-73 75-83 71 9 76 83-56-31-151 0z" fill="#b88968" stroke="#704d39" stroke-width="5"/><path d="M125 157q15-79 84-93 75 16 89 93" fill="none" stroke="#654833" stroke-width="11"/>
-<!-- kind brows, eyes and smile -->
-<path d="M145 214q24-17 48-1m34 0q24-17 48 1" fill="none" stroke="#70513d" stroke-width="8" stroke-linecap="round"/><ellipse cx="169" cy="231" rx="7" ry="9" fill="#332820"/><ellipse cx="252" cy="231" rx="7" ry="9" fill="#332820"/><circle cx="171" cy="228" r="2.5" fill="#fff1d2"/><circle cx="254" cy="228" r="2.5" fill="#fff1d2"/>
-<path d="M207 229q-8 36 2 42 10 6 21-1" fill="none" stroke="#996c4d" stroke-width="6" stroke-linecap="round"/><path d="M177 279q31 28 67 0" fill="none" stroke="#844d40" stroke-width="6" stroke-linecap="round"/>
-<!-- full, groomed white beard -->
-<path d="M126 270q20 4 38 17 41 24 81-1 16-11 38-16l-8 80q-20 54-70 66-56-11-72-65z" fill="#e6deca" stroke="#8b806b" stroke-width="7"/><path d="M148 301q20 18 37 11m9 9q21 19 41-2m7-13q16-11 33-13m-120 36q17 10 30 8m42 9q19 9 37-4m-88 17q16 10 29 6m35 8q14 6 27-3" fill="none" stroke="#b6aa91" stroke-width="5" stroke-linecap="round"/>
-<!-- cowl and rope belt -->
-<path d="M114 313q82 41 186 0l48 44q-117 68-283 0z" fill="#6e4b33" stroke="#33231b" stroke-width="8"/><path d="M93 430q111 38 234-1" fill="none" stroke="#c3a16b" stroke-width="12"/><path d="M202 424q12 18 1 38m15-38q-9 19 2 37m-26-19h33" fill="none" stroke="#d4b47e" stroke-width="5"/>
-<!-- hands resting kindly, book -->
-<path d="M42 506q7-23 31-22l58 41-13 50-67-16q-22-20-9-53zm273-1q-4-24-28-22l-59 40 15 51 67-15q22-19 5-54z" fill="url(#skin)" stroke="#714e3b" stroke-width="6"/><path d="M153 502h110l-8 94q-46 21-96 0z" fill="#8c5538" stroke="#33231b" stroke-width="8"/><path d="M208 507v86m-39-69h28m-28 15h28" stroke="#d0b684" stroke-width="4"/>
-<!-- habit folds and hem -->
-<path d="M39 633q53-20 97 0t87 0 91 0 76 3M72 572q24 24 23 61m223-67q-25 29-19 65" fill="none" stroke="#b08760" stroke-width="8" opacity=".5"/><path d="M53 640q153 27 320 1" fill="none" stroke="#a98662" stroke-width="7"/>
+<ellipse cx="105" cy="230" rx="22" ry="32" fill="url(#skin)" stroke="#704d39" stroke-width="5"/><ellipse cx="315" cy="230" rx="22" ry="32" fill="url(#skin)" stroke="#704d39" stroke-width="5"/>
+<!-- tonsure and hair ring -->
+<path d="M126 208q-4-112 84-133 80 17 84 133-12-35-36-39-52 25-101 0-18 7-31 39z" fill="#f0e5d0" stroke="#aba18d" stroke-width="7"/><path d="M145 176q56-42 124 0" fill="none" stroke="#fff6e5" stroke-width="12"/>
+<!-- kind face -->
+<path d="M126 208q1-70 83-78 80 7 85 78l-9 87q-22 72-77 75-60-3-78-75z" fill="url(#skin)" stroke="#704d39" stroke-width="7"/>
+<path d="M143 222q25-22 52 0m40 0q27-22 52 0" fill="none" stroke="#f3ead8" stroke-width="17" stroke-linecap="round"/><path d="M146 234q23-24 43 0m48 0q22-24 44 0" fill="none" stroke="#5b4235" stroke-width="9" stroke-linecap="round"/><ellipse cx="169" cy="241" rx="7" ry="10" fill="#453b32"/><ellipse cx="256" cy="241" rx="7" ry="10" fill="#453b32"/><circle cx="171" cy="237" r="3" fill="#fff1d5"/><circle cx="258" cy="237" r="3" fill="#fff1d5"/>
+<path d="M212 238q-8 37-20 52 19 13 39 0" fill="none" stroke="#a97959" stroke-width="8" stroke-linecap="round"/><path d="M184 302q28 19 58 0" fill="none" stroke="#8d5547" stroke-width="6" stroke-linecap="round"/>
+<!-- shaped full white beard -->
+<path d="M133 287q18 24 39 19 29 23 67 0 22 5 39-19l-8 94q-12 61-61 83-50-22-67-83z" fill="#eee6d7" stroke="#aba18f" stroke-width="8"/><path d="M145 309q22 15 39 5 23 23 47 0 21 10 38-5m-119 31q21 15 43 7m42-7q21 8 42-7m-112 34q27 16 53 9m15 0q26 7 51-9m-105 32q25 14 48 8m10 0q24 6 46-8m-88 35q22 11 40 7m10 0q20 4 40-7" fill="none" stroke="#c9c0b0" stroke-width="8" stroke-linecap="round"/>
+<!-- cowl mantle -->
+<path d="M126 303q-68 22-83 98l34 91q40-74 103-87m112-102q67 27 85 98l-34 91q-34-71-97-87" fill="#67462f" stroke="#33241d" stroke-width="10"/><path d="M118 382q-25 54-43 101m228-101q25 54 43 101" fill="none" stroke="#a27c55" stroke-width="9" opacity=".7"/>
+<!-- rope belt and knot -->
+<path d="M42 527q165 51 337 1" fill="none" stroke="#d1b17b" stroke-width="16"/><path d="M221 529q-25 20 0 37 27-15 1-37-18 23 0 49" fill="none" stroke="#e4c894" stroke-width="9"/><path d="M197 525l-20 52m53-51 18 54" stroke="#d5b985" stroke-width="8"/>
+<!-- gentle habit folds and sleeves -->
+<path d="M91 409q-26 95-25 211m258-210q34 98 34 212M145 579q61 23 72 100m70-100q-55 34-58 100" fill="none" stroke="#987553" stroke-width="9" opacity=".6"/>
+<!-- hands -->
+<path d="M73 466q-35 25-18 66 23 27 47-2l19-57" fill="url(#skin)" stroke="#634633" stroke-width="8"/><path d="M347 466q35 25 18 66-23 27-47-2l-19-57" fill="url(#skin)" stroke="#634633" stroke-width="8"/>
+<!-- sandals -->
+<path d="M75 653q58-25 100 4l13 25q-54 20-115 0zM228 682q50-35 112-15l12 21q-61 25-121 8z" fill="#69442c" stroke="#241b16" stroke-width="9"/><path d="M91 654l28 27m27-31 18 33m86-3 34-15m-10 35 39-27" stroke="#bd8e5d" stroke-width="8"/>
 </svg>

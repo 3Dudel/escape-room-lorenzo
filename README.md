@@ -1,25 +1,17 @@
 # Lorenzo und die Klosterküche
 
-Ein kleines, offline spielbares Point-and-Click-Abenteuer zu Shakespeares *Romeo und Julia*. In einer breiten, handgezeichneten Klosterküche hilft man dem zerstreuten Bruder Lorenzo bei fünf Rätseln und sucht dabei fünf Zutaten.
+Ein offline spielbares, deutsches Point-and-Click-Abenteuer zu Shakespeares *Romeo und Julia*. Hilf Bruder Lorenzo in seiner verwinkelten, nächtlichen Klosterküche, fünf Zutaten für Julias Schlaftrank zu finden.
 
 ## Spielen
 
-`index.html` lokal in einem modernen Browser öffnen. Die Küche ist ein Panorama: mit Finger oder Maus horizontal wischen/ziehen, die Pfeile verwenden oder die Tastaturpfeile drücken. Gegenstände durch kurzes Antippen/Klicken untersuchen. Fünf kleine Symbole oben zeigen den Fortschritt. „Hinweis“ führt nach kurzer Zeit in die Gegend der nächsten Zutat. Keine Bibliotheken, Webfonts oder Internetverbindung erforderlich.
+`index.html` in einem modernen Browser öffnen. Das Spiel beginnt mit vier kurzen, antippbaren Erzählkarten. Ziehe oder wische über die Küche, nutze die Pfeile oder die Tastaturpfeile. Gegenstände lassen sich direkt antippen; fünf Symbole zeigen den Fortschritt. „Hinweis“ springt zur nächsten gesuchten Zutat. Im URL-Modus `?debug` werden die Hotspot-Flächen zur Kontrolle sichtbar.
 
-## Die fünf Rätsel
-
-1. Figuren den Häusern Montague, Capulet und der Seite des Fürsten zuordnen.
-2. Sechs Zitate den passenden Szenen aus den Akten 1–3 zuordnen.
-3. Sieben Ereignisse aus den Akten 1–3 per Ziehen (auch per Touch) chronologisch ordnen. Die Startfolge wird gemischt und ist nie die Lösung.
-4. Eine Auswahlfrage zum ersten Treffen von Romeo und Julia.
-5. Eine Auswahlfrage zu Romeos Verbannung.
-
-Der Plan Lorenzos und die Zeitspanne des Schlaftranks werden erst nach allen fünf Rätseln aufgedeckt.
+Das Panorama ist eine eigens gezeichnete, breite SVG-Küche. Sie enthält zahlreiche Gegenstände, die beim Antippen Lorenzos kurze Kommentare auslösen. Die fünf Zutaten sind Salz, Schwefel, Mohn, Kaktusblüte und Papaya-Nektar. Jede öffnet ihr eigenes Rätsel: Figuren zuordnen, Zitate Szenen zuordnen, Ereignisse per Ziehen ordnen sowie zwei Inhaltsfragen. Falsche Antworten geben einen Hinweis und können erneut versucht werden. Nach jeder Lösung erinnert sich Lorenzo an einen weiteren Teil der Geschichte; den Schlaftrank-Plan erfährt man erst am Ende.
 
 ## Dateien
 
-- `index.html` – Spiel und Interaktionen.
-- `images/kueche.svg` – 3000 × 1000 Panorama mit Gegenständen und daran ausgerichteten unsichtbaren Suchflächen.
-- `images/lorenzo.svg` – Lorenzo als separater Charakter-Sprite.
+- `index.html` – Spiel, Story, Rätsel und Interaktionen; ohne externe Abhängigkeiten.
+- `images/kueche.svg` – 3000 × 1000 handgezeichnetes Panorama mit warmer Feuerbeleuchtung und kühlen Nachtschatten.
+- `images/lorenzo.svg` – Charakter-Sprite von Bruder Lorenzo.
 
-Die Illustrationen sind SVG-Vektorgrafiken. Das Spiel ist lokal und eigenständig spielbar.
+Das Spiel benötigt weder Internetverbindung noch Bibliotheken, Webfonts oder externe Ressourcen. Hotspots sind unabhängige DOM-Schaltflächen, über Prozentkoordinaten am Panorama ausgerichtet; beim Ziehen der Ansicht wird kein Pointer-Capture vor einer Bewegung über acht Pixel gesetzt.
