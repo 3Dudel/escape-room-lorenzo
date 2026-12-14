@@ -1,17 +1,14 @@
-# Lorenzo und die Klosterküche
+# Bruder Lorenzo und die Klosterküche
 
-Ein offline spielbares, deutsches Point-and-Click-Abenteuer zu Shakespeares *Romeo und Julia*. Hilf Bruder Lorenzo in seiner verwinkelten, nächtlichen Klosterküche, fünf Zutaten für Julias Schlaftrank zu finden.
+Ein deutsches Point-and-click-Rätselspiel: Hilf Bruder Lorenzo, fünf verlorene Zutaten und seine Erinnerung an Romeo und Julia wiederzufinden. Spiele mit Maus oder Touch – wische durch die lange Klosterküche und tippe Gegenstände an.
 
 ## Spielen
-
-`index.html` in einem modernen Browser öffnen. Das Spiel beginnt mit vier kurzen, antippbaren Erzählkarten. Ziehe oder wische über die Küche, nutze die Pfeile oder die Tastaturpfeile. Gegenstände lassen sich direkt antippen; fünf Symbole zeigen den Fortschritt. „Hinweis“ springt zur nächsten gesuchten Zutat. Im URL-Modus `?debug` werden die Hotspot-Flächen zur Kontrolle sichtbar.
-
-Das Panorama ist eine eigens gezeichnete, breite SVG-Küche. Sie enthält zahlreiche Gegenstände, die beim Antippen Lorenzos kurze Kommentare auslösen. Die fünf Zutaten sind Salz, Schwefel, Mohn, Kaktusblüte und Papaya-Nektar. Jede öffnet ihr eigenes Rätsel: Figuren zuordnen, Zitate Szenen zuordnen, Ereignisse per Ziehen ordnen sowie zwei Inhaltsfragen. Falsche Antworten geben einen Hinweis und können erneut versucht werden. Nach jeder Lösung erinnert sich Lorenzo an einen weiteren Teil der Geschichte; den Schlaftrank-Plan erfährt man erst am Ende.
+Öffne `index.html` in einem modernen Browser. Hänge `?debug` an die Adresse, um die im normalen Spiel unsichtbaren Zielbereiche einzublenden. Die Ansicht ist für Touchgeräte und Hochformat ausgelegt.
 
 ## Dateien
+- `index.html` – Spiel, Dialoge, Rätsel und interaktive Trefferbereiche
+- `images/kueche.svg` – Panoramaillustration
+- `images/lorenzo.svg` – Bruder Lorenzo
+- `build_scene.py` – gemeinsamer Generator für Panoramaobjekte und Hotspot-Koordinatendaten
 
-- `index.html` – Spiel, Story, Rätsel und Interaktionen; ohne externe Abhängigkeiten.
-- `images/kueche.svg` – 3000 × 1000 handgezeichnetes Panorama mit warmer Feuerbeleuchtung und kühlen Nachtschatten.
-- `images/lorenzo.svg` – Charakter-Sprite von Bruder Lorenzo.
-
-Das Spiel benötigt weder Internetverbindung noch Bibliotheken, Webfonts oder externe Ressourcen. Hotspots sind unabhängige DOM-Schaltflächen, über Prozentkoordinaten am Panorama ausgerichtet; beim Ziehen der Ansicht wird kein Pointer-Capture vor einer Bewegung über acht Pixel gesetzt.
+Enthalten sind fünf Rätsel: Familienzuordnung, Zitatzuordnung, geschüttelte Ereignisfolge und zwei Wissensfragen. Die Ereignisfolge startet nie in gelöster Reihenfolge. Der 42-Stunden-Plan wird erst im Finale erwähnt.

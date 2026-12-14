@@ -1,29 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 700" role="img" aria-label="Bruder Lorenzo, freundlicher älterer Franziskaner">
-<defs><linearGradient id="robe" x2="1" y2="1"><stop stop-color="#77553b"/><stop offset=".48" stop-color="#563a2b"/><stop offset="1" stop-color="#34251f"/></linearGradient><linearGradient id="skin" x2=".3" y2="1"><stop stop-color="#f0c99e"/><stop offset="1" stop-color="#bd8e6a"/></linearGradient><radialGradient id="glow"><stop stop-color="#efbf72" stop-opacity=".3"/><stop offset="1" stop-color="#efbf72" stop-opacity="0"/></radialGradient></defs>
-<ellipse cx="210" cy="666" rx="170" ry="28" fill="#17100d" opacity=".4"/><ellipse cx="205" cy="320" rx="190" ry="270" fill="url(#glow)"/>
-<!-- habit silhouette -->
-<path d="M150 284q-75 25-99 103L20 643q83 41 185 23 111 23 195-22l-38-261q-10-75-96-99z" fill="url(#robe)" stroke="#2b201b" stroke-width="12"/>
-<path d="M154 288q14 102 54 364m58-364q-32 126-34 364" fill="none" stroke="#9b7655" stroke-width="9" opacity=".56"/><path d="M119 361q-54 40-64 140m247-140q51 41 61 140" fill="none" stroke="#a07a58" stroke-width="8" opacity=".45"/>
-<!-- hood behind head -->
-<path d="M101 207q8-144 111-161 109 16 113 161-25 79-112 93-87-14-112-93z" fill="#62432f" stroke="#33241d" stroke-width="12"/><path d="M124 210q2-113 88-135 82 21 89 135" fill="#79583d" stroke="#3a291f" stroke-width="8"/>
-<!-- head ears -->
-<ellipse cx="105" cy="230" rx="22" ry="32" fill="url(#skin)" stroke="#704d39" stroke-width="5"/><ellipse cx="315" cy="230" rx="22" ry="32" fill="url(#skin)" stroke="#704d39" stroke-width="5"/>
-<!-- tonsure and hair ring -->
-<path d="M126 208q-4-112 84-133 80 17 84 133-12-35-36-39-52 25-101 0-18 7-31 39z" fill="#f0e5d0" stroke="#aba18d" stroke-width="7"/><path d="M145 176q56-42 124 0" fill="none" stroke="#fff6e5" stroke-width="12"/>
-<!-- kind face -->
-<path d="M126 208q1-70 83-78 80 7 85 78l-9 87q-22 72-77 75-60-3-78-75z" fill="url(#skin)" stroke="#704d39" stroke-width="7"/>
-<path d="M143 222q25-22 52 0m40 0q27-22 52 0" fill="none" stroke="#f3ead8" stroke-width="17" stroke-linecap="round"/><path d="M146 234q23-24 43 0m48 0q22-24 44 0" fill="none" stroke="#5b4235" stroke-width="9" stroke-linecap="round"/><ellipse cx="169" cy="241" rx="7" ry="10" fill="#453b32"/><ellipse cx="256" cy="241" rx="7" ry="10" fill="#453b32"/><circle cx="171" cy="237" r="3" fill="#fff1d5"/><circle cx="258" cy="237" r="3" fill="#fff1d5"/>
-<path d="M212 238q-8 37-20 52 19 13 39 0" fill="none" stroke="#a97959" stroke-width="8" stroke-linecap="round"/><path d="M184 302q28 19 58 0" fill="none" stroke="#8d5547" stroke-width="6" stroke-linecap="round"/>
-<!-- shaped full white beard -->
-<path d="M133 287q18 24 39 19 29 23 67 0 22 5 39-19l-8 94q-12 61-61 83-50-22-67-83z" fill="#eee6d7" stroke="#aba18f" stroke-width="8"/><path d="M145 309q22 15 39 5 23 23 47 0 21 10 38-5m-119 31q21 15 43 7m42-7q21 8 42-7m-112 34q27 16 53 9m15 0q26 7 51-9m-105 32q25 14 48 8m10 0q24 6 46-8m-88 35q22 11 40 7m10 0q20 4 40-7" fill="none" stroke="#c9c0b0" stroke-width="8" stroke-linecap="round"/>
-<!-- cowl mantle -->
-<path d="M126 303q-68 22-83 98l34 91q40-74 103-87m112-102q67 27 85 98l-34 91q-34-71-97-87" fill="#67462f" stroke="#33241d" stroke-width="10"/><path d="M118 382q-25 54-43 101m228-101q25 54 43 101" fill="none" stroke="#a27c55" stroke-width="9" opacity=".7"/>
-<!-- rope belt and knot -->
-<path d="M42 527q165 51 337 1" fill="none" stroke="#d1b17b" stroke-width="16"/><path d="M221 529q-25 20 0 37 27-15 1-37-18 23 0 49" fill="none" stroke="#e4c894" stroke-width="9"/><path d="M197 525l-20 52m53-51 18 54" stroke="#d5b985" stroke-width="8"/>
-<!-- gentle habit folds and sleeves -->
-<path d="M91 409q-26 95-25 211m258-210q34 98 34 212M145 579q61 23 72 100m70-100q-55 34-58 100" fill="none" stroke="#987553" stroke-width="9" opacity=".6"/>
-<!-- hands -->
-<path d="M73 466q-35 25-18 66 23 27 47-2l19-57" fill="url(#skin)" stroke="#634633" stroke-width="8"/><path d="M347 466q35 25 18 66-23 27-47-2l-19-57" fill="url(#skin)" stroke="#634633" stroke-width="8"/>
-<!-- sandals -->
-<path d="M75 653q58-25 100 4l13 25q-54 20-115 0zM228 682q50-35 112-15l12 21q-61 25-121 8z" fill="#69442c" stroke="#241b16" stroke-width="9"/><path d="M91 654l28 27m27-31 18 33m86-3 34-15m-10 35 39-27" stroke="#bd8e5d" stroke-width="8"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 620" role="img" aria-label="Bruder Lorenzo, freundlicher Mönch mit brauner Kutte und Tonsur">
+<defs><linearGradient id="habit" x2="1" y2="1"><stop stop-color="#987047"/><stop offset=".42" stop-color="#69432e"/><stop offset="1" stop-color="#38261f"/></linearGradient><linearGradient id="skin" x2=".2" y2="1"><stop stop-color="#f5d0a3"/><stop offset="1" stop-color="#c18760"/></linearGradient><linearGradient id="hood" x2="1" y2="1"><stop stop-color="#795538"/><stop offset="1" stop-color="#493020"/></linearGradient></defs>
+<!-- compact warm friar silhouette, readable at mobile scale -->
+<ellipse cx="177" cy="594" rx="130" ry="18" fill="#120e0b" opacity=".55"/>
+<path d="M94 280Q53 306 39 377L18 574q66 38 159 16 88 22 165-17l-31-202q-10-66-68-91z" fill="url(#habit)" stroke="#2b1c16" stroke-width="12" stroke-linejoin="round"/>
+<path d="M106 308q-33 67-34 225m159-228q34 90 35 234m-94-202-4 242" fill="none" stroke="#bd9361" stroke-width="8" opacity=".55"/>
+<path d="M88 211q-3-135 92-169 104 27 101 167-22 80-101 91-76-12-92-89z" fill="url(#hood)" stroke="#342219" stroke-width="11"/><path d="M108 203q8-105 72-126 66 21 77 126" fill="#89613f" stroke="#39271d" stroke-width="7"/>
+<ellipse cx="86" cy="243" rx="19" ry="25" fill="url(#skin)" stroke="#79533a" stroke-width="5"/><ellipse cx="274" cy="243" rx="19" ry="25" fill="url(#skin)" stroke="#79533a" stroke-width="5"/>
+<path d="M96 188q3-91 83-104 84 13 85 104l-9 88q-14 69-76 79-62-10-76-79z" fill="url(#skin)" stroke="#81593d" stroke-width="6"/>
+<!-- tonsure, short side hair --> <path d="M119 152q9-64 60-77 56 13 65 77-48-23-125 0z" fill="#c49068" stroke="#805539" stroke-width="5"/><path d="M111 155q13-77 69-92 63 16 74 92" fill="none" stroke="#5c3928" stroke-width="11"/>
+<!-- lively eyes and kind expression --> <path d="M125 214q22-17 45-2m33 0q23-16 45 2" fill="none" stroke="#68452f" stroke-width="7" stroke-linecap="round"/><ellipse cx="147" cy="231" rx="7" ry="9" fill="#30231d"/><ellipse cx="226" cy="231" rx="7" ry="9" fill="#30231d"/><circle cx="149" cy="228" r="2.4" fill="#fff1d1"/><circle cx="228" cy="228" r="2.4" fill="#fff1d1"/><path d="M184 230q-9 31 0 38 10 6 19-1" fill="none" stroke="#98664a" stroke-width="5" stroke-linecap="round"/><path d="M155 273q30 22 60 0" fill="none" stroke="#904c3b" stroke-width="6" stroke-linecap="round"/>
+<!-- neat short beard --> <path d="M119 269q18 3 35 18 30 17 61 0 17-14 35-18l-8 61q-16 37-58 45-42-8-59-45z" fill="#e5ddc9" stroke="#887c68" stroke-width="6"/><path d="M141 300q16 12 28 7m14 8q18 13 32-2m15-12q12-8 25-11m-104 31q13 8 23 6m42 6q13 5 25-3m-78 21q14 7 25 4" fill="none" stroke="#b5a991" stroke-width="4" stroke-linecap="round"/>
+<!-- cowl and rope --> <path d="M105 313q71 32 151 0l35 37q-95 51-220 0z" fill="#795137" stroke="#38251b" stroke-width="7"/><path d="M71 427q105 31 212 0" fill="none" stroke="#d1ad75" stroke-width="11"/><path d="M174 421q10 16 0 32m15-32q-9 15 2 32m-24-16h32" fill="none" stroke="#ebc987" stroke-width="4"/>
+<!-- hands and a little book --> <path d="M38 477q9-20 29-17l48 37-11 38-55-13q-20-16-11-45zm282 0q-8-20-29-17l-48 37 12 38 54-13q20-16 11-45z" fill="url(#skin)" stroke="#79553e" stroke-width="5"/><path d="M136 474h83l-7 70q-35 17-72 0z" fill="#8e5238" stroke="#37251d" stroke-width="7"/><path d="M177 479v62m-27-48h20m-20 13h20" stroke="#d6ba86" stroke-width="3"/>
+<path d="M39 566q53-17 93 0t83 0 84 0 42 0" fill="none" stroke="#c19462" stroke-width="7" opacity=".6"/>
 </svg>
